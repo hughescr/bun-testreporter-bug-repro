@@ -1,0 +1,15 @@
+{
+  "name": "bun-testreporter-bug-repro",
+  "version": "1.0.0",
+  "description": "Minimal reproduction for Bun TestReporter events not firing",
+  "type": "module",
+  "scripts": {
+    "repro": "./run-repro.sh"
+  },
+  "devDependencies": {
+    "@types/bun": "^1.3.5",
+    "@types/node": "^25.0.6",
+    "@types/ws": "^8.18.1",
+    "ws": "^8.18.0"
+  }
+}
